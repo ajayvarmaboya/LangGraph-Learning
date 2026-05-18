@@ -1,0 +1,9 @@
+Java is an object oriented programming language.
+
+Spring Boot is used for backend development.
+
+LangGraph is a framework for AI workflows.
+
+RAG means Retrieval Augmented Generation.
+
+Vector databases store embeddings for semantic search.
